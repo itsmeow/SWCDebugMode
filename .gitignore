@@ -74,4 +74,3 @@ bin/
 obj/
 **/Build/*.dll
 **/Build/*.zip
-**/Build/**/
