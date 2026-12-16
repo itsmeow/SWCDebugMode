@@ -6,4 +6,4 @@ This mod also adds a custom slider to Dev Cheats that allows you to edit the Thi
 
 Run using [BepInEx 5.4](https://github.com/BepInEx/BepInEx/releases) (or from [Thunderstore](https://thunderstore.io/c/sorry-were-closed/p/BepInEx/BepInExPack/)).
 
-[r2modman](https://r2modman.com/) or [Thunderstore Mod Manager](https://www.overwolf.com/app/thunderstore-thunderstore_mod_manager) can be used to easily manage installed mods for Sorry We're Closed.
+[r2modman](https://github.com/ebkr/r2modmanPlus/releases) or [Thunderstore Mod Manager](https://www.overwolf.com/app/thunderstore-thunderstore_mod_manager) can be used to easily manage installed mods for Sorry We're Closed.
